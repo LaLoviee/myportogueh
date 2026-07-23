@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Julian | Security Researcher & Pentester</title>
+
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary navigation">
+
+      <ul class="nav-menu">
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </nav>
+
+    <div class="mobile-menu">
+      <a href="#profile">Profile</a>
+      <a href="#about">About</a>
+      <a href="#process">Process</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" id="profile">
+      <div class="container hero-grid">
+        <article class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+          <p class="eyebrow">Security Researcher</p>
+          <h1>HEY, JULIAN HERE</h1>
+          <h2>Web Penetration Tester</h2>
+          <p class="hero-description">
+            Driven by curiosity and a commitment to digital security. I specialize in ethical hacking, discovering critical web application vulnerabilities, and responsibly disclosing them to Indonesian government CSIRT teams to help build a safer internet.
+          </p>
+
+          <div class="contact-card" id="contact">
+            <div class="contact-row">
+              <span class="contact-icon" aria-hidden="true"><i class="fa-solid fa-envelope"></i></span>
+              <span>juliantoprasetia@gmail.com</span>
+            </div>
+            <div class="contact-row">
+              <span class="contact-icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span>
+              <span>Kota Bekasi</span>
+            </div>
+
+        <div class="social-links" aria-label="Social media links">
+          <a href="https://instagram.com/chrvert_" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/julianto-adi-prasetia-8819b9375?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <a href="https://github.com/LaLoviee" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+        </div>
+        </article>
+
+        <aside class="hero-visual" aria-label="Profile Visual" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="200">
+          <div class="shape shape-square-large"></div>
+          <div class="shape shape-square-small"></div>
+          <div class="shape shape-triangle"></div>
+          <div class="shape shape-circle"></div>
+
+          <div class="image-frame">
+            <img src="assets/profile.jpg" alt="Julian Portrait" />
+            <a href="#contact" class="cta-button">Let's Connect</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+<section class="about-section" id="about">
+  <div class="container">
+    <p class="eyebrow" data-aos="fade-up">My Story</p>
+    <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">A Bit About Me</h2>
+    <div class="about-grid">
+      <p data-aos="fade-up" data-aos-delay="200">
+        I am a security enthusiast with a strong focus on web application penetration testing. I enjoy exploring how digital infrastructures work—and more importantly, how to secure them from potential threats before they can be exploited.
+      </p>
+      <p data-aos="fade-up" data-aos-delay="300">
+        When I am not hunting for bugs, I continuously challenge myself by developing custom automated OSINT scripts, testing databases for flaws, and ensuring my disclosure reports provide clear, actionable insights for provincial CSIRT and other security teams.
+      </p>
+    </div>
+  </div>
+</section>
+
+    <section class="process-section" id="process">
+      <div class="container">
+        <p class="eyebrow" data-aos="fade-up">Methodology</p>
+        <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Bug Hunting Process</h2>
+        
+        <div class="process-grid">
+          <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+            <span class="step-number">01</span>
+            <h4 class="step-title">Reconnaissance & OSINT</h4>
+            <p class="step-desc">
+              Gathering intelligence on target domains. I utilize custom dorking methods and automated scanning routines to map out the attack surface and find hidden endpoints.
+            </p>
+          </div>
+
+          <div class="process-step" data-aos="fade-up" data-aos-delay="200">
+            <span class="step-number">02</span>
+            <h4 class="step-title">Vulnerability Assessment</h4>
+            <p class="step-desc">
+              Actively testing web applications for security flaws. This includes identifying injection points, misconfigurations, and validating potential exploits safely.
+            </p>
+          </div>
+
+          <div class="process-step" data-aos="fade-up" data-aos-delay="300">
+            <span class="step-number">03</span>
+            <h4 class="step-title">Verification & PoC</h4>
+            <p class="step-desc">
+              Developing a clear Proof of Concept (PoC) to demonstrate the impact of the vulnerability without causing disruption to the live environment or user data.
+            </p>
+          </div>
+
+          <div class="process-step" data-aos="fade-up" data-aos-delay="400">
+            <span class="step-number">04</span>
+            <h4 class="step-title">Responsible Disclosure</h4>
+            <p class="step-desc">
+              Drafting comprehensive vulnerability reports and coordinating with the respective government CSIRT teams to ensure patches are applied securely and promptly.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="showcase-section" id="certificates">
+      <div class="container">
+        <p class="eyebrow" data-aos="fade-up">Achievements</p>
+        <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Certificates & Acknowledgements</h2>
+        
+        <div class="zigzag-gallery">
+          <article class="zigzag-item" data-aos="fade-up" data-aos-duration="800">
+            <div class="zigzag-image">
+              <img src="assets/cert-1.png" alt="Sertifikat Apresiasi Pemkot Bekasi" />
+            </div>
+            <div class="zigzag-info">
+              <h4>Diskominfo Kota Bekasi Acknowledgement</h4>
+              <p class="zigzag-category">VULNERABILITY DISCLOSURE</p>
+              <p class="zigzag-desc">Certificate of appreciation awarded by the Department of Communication, Informatics, Statistics, and Encryption of Bekasi City for the active role and contribution in discovering and reporting a vulnerability on their managed government website.</p>
+            </div>
+          </article>
+
+          <article class="zigzag-item" data-aos="fade-up" data-aos-duration="800">
+            <div class="zigzag-image">
+              <img src="assets/cert-2.png" alt="Piagam Penghargaan Kemenag Kota Malang" />
+            </div>
+            <div class="zigzag-info">
+              <h4>Kemenag Kota Malang Recognition</h4>
+              <p class="zigzag-category">VULNERABILITY DISCLOSURE</p>
+              <p class="zigzag-desc">An official charter of appreciation from the Ministry of Religious Affairs of Malang City for responsibly discovering and reporting a security bug on their official website, helping to maintain their information system security.</p>
+            </div>
+          </article>
+
+          <article class="zigzag-item" data-aos="fade-up" data-aos-duration="800">
+            <div class="zigzag-image">
+              <img src="assets/cert-3.png" alt="Sertifikat Apresiasi CSIRT Kota Magelang" />
+            </div>
+            <div class="zigzag-info">
+              <h4>CSIRT Kota Magelang Acknowledgement</h4>
+              <p class="zigzag-category">VULNERABILITY DISCLOSURE</p>
+              <p class="zigzag-desc">Certificate of appreciation presented by CSIRT Magelang City for ethically discovering and reporting a vulnerability within the city's electronic system, contributing to a safer cyber environment.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
